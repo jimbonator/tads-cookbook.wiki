@@ -21,7 +21,7 @@ It's just like every other magic wand you've seen.
 ```
 
 ## Implementation
-_(Implementation examples use the test harness.)_
+_(Implementation examples use the [[test harness]].)_
 ```
 MagicWand: Thing
   location = northRoom
