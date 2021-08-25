@@ -6,7 +6,7 @@ Say you have an item in a room.  You want the item to have a different descripti
 This can be used for several effects.  Say, if it's out-of-place, or something the character desires or needs.
 
 ## Solution
-Use the `initialSpecialDesc` [[printed text]] property.  TADS will display this text as part of a room's description until the item has been moved or picked up:
+Use the `initialSpecialDesc` [[printed text|PrintedText]] property.  TADS will display this text as part of a room's description until the item has been moved or picked up:
 ```
 >north
 This is the north room.
