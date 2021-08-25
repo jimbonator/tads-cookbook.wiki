@@ -1,1 +1,1 @@
-_TADS 3 Cookbook_
+_[TADS 3 Cookbook](https://github.com/jimbonator/tads-cookbook/wiki)_
