@@ -9,7 +9,7 @@ This can be used for several effects.  Say, if it's out-of-place, or something t
 Use the `initialSpecialDesc` [[printed text]] property.  TADS will display this text as part of a room's description until the item has been moved or picked up:
 ```
 >north
-You enter a room.
+This is the north room.
 
 A gleaming magic wand is here.
 
@@ -17,7 +17,15 @@ A gleaming magic wand is here.
 Taken.
 
 >examine wand
-It's just like every other magic wand you've seen.
+It's a boring magic wand.
+
+>drop wand
+Dropped.
+
+>look
+This is the north room.
+
+A boring magic wand is here.
 ```
 
 ## Implementation
@@ -25,7 +33,7 @@ _(Implementation examples use the [[test harness]].)_
 ```
 MagicWand: Thing
   location = northRoom
-  desc = "It's just like every other magic wand you've seen.  "
+  desc = "A boring magic wand.  "
   initialSpecDesc = "A gleaming magic wand is here.  "
 ;
 ```
