@@ -1,1 +1,1 @@
-_[TADS 3 Cookbook](https://github.com/jimbonator/tads-cookbook/wiki).  Recipes use the [[Kitchen]].  Each recipe solely responsible for cleaning up their own mess._
+_[TADS 3 Cookbook](https://github.com/jimbonator/tads-cookbook/wiki). [[Contribute|Contributing]] your own recipes. Most recipes use the [[Kitchen]].  Each recipe solely responsible for cleaning up their own mess._
