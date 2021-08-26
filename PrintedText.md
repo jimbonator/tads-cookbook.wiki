@@ -20,3 +20,4 @@ fnortiner: Thing
   }
 ; 
 ```
+As a rule of thumb, if the property ends with `Desc` (such as `desc`, `feelDesc`, or `lookInDesc`), it should be a double-quoted string.
