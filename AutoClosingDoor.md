@@ -36,7 +36,7 @@ It's a swinging door leading out of the kitchen.  It's closed.
 ```
 
 ## Solution
-Use the `AutoClosingDoor` class.  It operates exactly like `Door` but will close after the player passes through it:
+The `AutoClosingDoor` class operates exactly like `Door` but will close after the player passes through it:
 ```
 //
 // in the kitchen
