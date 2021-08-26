@@ -9,6 +9,11 @@ Kitchen
 
 A gleaming magic wand is here.
 
+>look
+Kitchen
+
+A gleaming magic wand is here.
+
 >get wand
 Taken.
 
