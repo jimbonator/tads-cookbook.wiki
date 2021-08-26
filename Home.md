@@ -2,4 +2,4 @@
 
 ## Item Basics
 
-* [[Give an item a different description until it's moved or picked up|initSpecialDesc]]
+* [[First impressions|initSpecialDesc]]: Give an item a different description until it's moved or picked up
