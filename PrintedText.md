@@ -1,3 +1,5 @@
+> "I often quote myself.  It adds spice to my conversation." &ndash; George Bernard Shaw
+
 The TADS library defines certain properties as expected to hold double-quoted strings.  These are strings which print text when they are used in a line of code:
 ```
 fnortiner: Thing
