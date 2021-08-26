@@ -1,4 +1,4 @@
-# "Who you are": Making a keyboard
+# "Who you are": Make a keyboard
 
 > "At the typewriter you find out who you are." &ndash; Tom Robbins
 
