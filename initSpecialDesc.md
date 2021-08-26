@@ -3,7 +3,7 @@
 ## Problem
 You have an item and you want a unique description when it's first seen.  Once the item is moved or picked up, the description should revert to a standard text.
 
-This can be used for several effects.  For example, if an item appears out of place, or to make a significant first impression upon the player:
+This can be used for several effects, for example, if an item appears out of place, or to make a significant first impression upon the player:
 ```
 Kitchen
 
