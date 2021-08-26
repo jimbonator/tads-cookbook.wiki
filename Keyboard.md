@@ -24,13 +24,6 @@ You type "underground empire" on the keyboard.
 ## Solution
 Override the `dobjFor(Type)` and `dobjFor(TypeOn)` direct verb handlers on the object:
 ```
-/*
- * Keyboard
- * Jim Nelson
- */
-
-#include <kitchen.t>
-
 Keyboard: Thing 'a keyboard' 'keyboard' @kitchen
   "A keyboard.  "
   // permit typing on the keyboard, but ask what the player wishes to type
