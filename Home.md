@@ -1,5 +1,7 @@
 # Welcome to the TADS 3 Cookbook
 
+* [[Contribute a recipe|Contributing]]
+
 ## Tangibles
 * [[First impressions|initSpecialDesc]]: Give an item a different description until it's moved or picked up
 * [["Who you are"|Keyboard]]: Make a keyboard
