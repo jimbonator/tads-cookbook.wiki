@@ -8,3 +8,6 @@
 
 ## Actions
 * [[Separated by the same language|VerbSynonyms]]: Make multiple verbs mean the same thing
+
+## Travel
+* [[Leave nothing but footprints|AutoClosingDoor]]: Make an auto-closing door
