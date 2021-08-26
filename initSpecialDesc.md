@@ -5,7 +5,7 @@ You have an item and you want a special initial description when it's first seen
 
 This can be used for several effects.  For example, if an item appears out of place, or to make a significant first impression upon the player:
 ```
-Staging Area
+Kitchen
 
 A gleaming magic wand is here.
 
@@ -19,7 +19,7 @@ A boring magic wand.
 Dropped.
 
 >look
-Staging Area
+Kitchen
 
 You see a magic wand here.
 ```
@@ -27,7 +27,7 @@ You see a magic wand here.
 ## Solution
 Use the `initSpecialDesc` [[printed text|PrintedText]] property:
 ```
-MagicWand: Thing 'a magic wand' 'magic wand' @stagingArea
+MagicWand: Thing 'a magic wand' 'magic wand' @kitchen
   "A boring magic wand.  "
   initSpecialDesc = "A gleaming magic wand is here.  "
 ;
