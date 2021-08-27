@@ -4,9 +4,10 @@
 > &ndash; Tony Robbins
 
 ## Problem
-If you want an item's or room's description to alter based on a change that's occurred, the temptation is to update the `desc` property:
+If you want an item's or room's description to alter based on a change that's occurred, the temptation is to update the `desc` property directly:
 ```
 pushMe: Button 'a button' 'button' @kitchen
+  "A nondescript button.  "
   isOn = nil
   dobjFor(Push) {
     action() {
