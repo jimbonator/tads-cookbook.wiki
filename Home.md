@@ -3,6 +3,7 @@
 * [[Contribute a recipe|Contributing]]
 
 ## Tangibles
+* [[Stay flexible|MutableDesc]]: Write a description that changes based on the situation
 * [[First impressions|initSpecialDesc]]: Give an item a different description until it's moved or picked up
 * [["Who you are"|Keyboard]]: Make a keyboard
 
