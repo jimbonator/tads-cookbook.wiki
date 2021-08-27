@@ -66,6 +66,8 @@ pushMe: Button 'a button' 'button' @kitchen
   }
 ;
 ```
+**Careful of the syntax: `desc {` instead of `desc =`.**
+
 This technique may be used for any describing property, such as [[initSpecialDesc]] or `feelDesc`.  See [["property as function"|PropertyAsFunction]] for more information.
 
 [Source](https://github.com/jimbonator/tads-cookbook/blob/main/src/MutableDesc/MutableDesc.t)
