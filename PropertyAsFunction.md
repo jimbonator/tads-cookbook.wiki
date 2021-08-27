@@ -20,7 +20,7 @@ cat: Thing
 For the above example, writing functions is verbose and only means extra typing.  This technique is useful whenever you want the property value to change based on some other element, such as the state of an object:
 ```
   fur {
-    return isIn(backyardPool) ? 'wet' ? 'soft';
+    return isIn(washtub) ? 'wet' ? 'soft';
   }
 ```
 See [[MutableDesc]] for another working example.
