@@ -1,6 +1,7 @@
 # "Who you are": Make a keyboard
 
-> "At the typewriter you find out who you are." &ndash; Tom Robbins
+> "At the typewriter you find out who you are."  
+> &ndash; Tom Robbins
 
 ## Problem
 Encountering a keyboard is a special kind of moment in interactive fiction: Unlike knobs, dials, levers, and combination locks, the player has an opportunity to enter just about anything they want into the game and expect a semi-intelligent reply.
