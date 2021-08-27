@@ -12,3 +12,7 @@
 
 ## Travel
 * [[Leave nothing but footprints|AutoClosingDoor]]: Make an auto-closing door
+
+## Language
+* [[Printed text|PrintedText]], also known as double-quoted strings
+* [[Writing properties as functions|PropertyAsFunction]]
