@@ -1,4 +1,4 @@
-@ The bloom is off the rose: Give an item a unique introduction when it's first seen
+# The bloom is off the rose: Give an item a unique introduction when it's first seen
 
 ## Problem
 You want an item to have a "magical" introduction when it's first seen, and fall back to a less flashy description when it's seen later:
