@@ -1,5 +1,7 @@
 # Welcome to the TADS 3 Cookbook
 
+_Tasty TADS 3 recipes for solving common and uncommon problems._
+
 * [[Contribute a recipe|Contributing]]
 
 ## Tangibles
