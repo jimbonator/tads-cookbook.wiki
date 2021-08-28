@@ -5,6 +5,7 @@
 ## Tangibles
 * [[Stay flexible|MutableDesc]]: Write a description that changes based on the situation
 * [[First impressions|initSpecialDesc]]: Give an item a different description until it's moved or picked up
+* [[The bloom is off the rose|useInitSpecialDesc]]: Give an item a unique introduction when it's first seen
 * [["Who you are"|Keyboard]]: Make a keyboard
 
 ## Actions
