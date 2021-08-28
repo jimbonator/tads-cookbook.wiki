@@ -16,6 +16,6 @@ _Tasty TADS 3 recipes for solving common and uncommon problems._
 ## Travel
 * [[Leave nothing but footprints|AutoClosingDoor]]: Make an auto-closing door
 
-## Language
+## Code
 * [[Printed text|PrintedText]], also known as double-quoted strings
 * [[Writing properties as functions|PropertyAsFunction]]
