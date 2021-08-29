@@ -1,5 +1,8 @@
 **If you'd like to contribute a recipe to the TADS 3 Cookbook, please use the [New Issue](https://github.com/jimbonator/tads-cookbook/issues/new) link to submit an entry.**
 
+> "A TADS3 cookbook, illustrating how to achieve specific things, would be very useful, though."  
+> &ndash; [James Mitchelhill](https://narkive.com/dyu5oWRx.18), 28 Dec., 2006
+
 ## Format
 To keep the Cookbook useful and consistent, each recipe should have the following essentials:
 
