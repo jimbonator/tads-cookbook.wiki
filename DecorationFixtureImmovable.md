@@ -4,7 +4,7 @@
 When users see the following, they are jolted from the reality of the game world (["mimesis"](https://www.ifwiki.org/index.php/Mimesis)):
 ```
 Kitchen
-Next to the kitchen sink is a vase on a cutting block.
+Next to the kitchen sink is a vase on a cutting board.
 
 >examine sink
 You see no sink here.
