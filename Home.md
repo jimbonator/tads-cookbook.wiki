@@ -9,6 +9,7 @@ _Tasty TADS 3 recipes for solving common and uncommon problems._
 * [[First impressions|initSpecialDesc]]: Give an item a different description until it's moved or picked up
 * [[The bloom is off the rose|useInitSpecialDesc]]: Give an item a unique introduction when it's first seen
 * [["Who you are"|Keyboard]]: Make a keyboard
+* [[Same-same, but different|DecorationFixtureImmovable]]: The distinctions between `Decoration`, `Fixture`, and `Immovable`
 
 ## Actions
 * [[Separated by the same language|VerbSynonyms]]: Make multiple verbs mean the same thing
