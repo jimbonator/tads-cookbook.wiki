@@ -6,8 +6,10 @@ _Tasty TADS 3 recipes for solving common and uncommon problems._
 
 ## Tangibles
 * [[Stay flexible|MutableDesc]]: Write a description that changes based on the situation
-* [[First impressions|initSpecialDesc]]: Give an item a different description until it's moved or picked up
-* [[The bloom is off the rose|useInitSpecialDesc]]: Give an item a unique introduction when it's first seen
+* Special descriptions:
+  * [[Absolutely unique|specialDesc]]: Give an item a unique room listing (`specialDesc`)
+  * [[First impressions|initSpecialDesc]]: Give an item a different room listing until it's moved or picked up (`initSpecialDesc`)
+  * [[The bloom is off the rose|useInitSpecialDesc]]: Give an item a unique introduction when it's first seen (`useInitSpecialDesc`)
 * [["Who you are"|Keyboard]]: Make a keyboard
 * [[Same-same, but different|DecorationFixtureImmovable]]: The distinctions between `Decoration`, `Fixture`, and `Immovable`
 
