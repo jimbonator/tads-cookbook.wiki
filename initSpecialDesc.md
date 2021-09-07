@@ -38,3 +38,7 @@ MagicWand: Thing 'a magic wand' 'magic wand' @kitchen
 ;
 ```
 [Source](https://github.com/jimbonator/tads-cookbook/blob/main/src/initSpecialDesc/initSpecialDesc.t)
+
+## See also
+* [[specialDesc]]
+* [[useInitSpecialDesc]]
