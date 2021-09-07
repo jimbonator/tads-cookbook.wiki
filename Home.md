@@ -18,5 +18,6 @@ _Tasty TADS 3 recipes for solving common and uncommon problems._
 * [[Leave nothing but footprints|AutoClosingDoor]]: Make an auto-closing door
 
 ## Code
+* [[adv3Lite]], an alternative library for the TADS 3 system
 * [[Printed text|PrintedText]], also known as double-quoted strings
 * [[Writing properties as functions|PropertyAsFunction]]
