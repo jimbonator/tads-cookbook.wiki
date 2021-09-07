@@ -1,4 +1,4 @@
-# Absolutely Unique: Give an item a unique room listing
+# Absolutely unique: Give an item a unique room listing
 
 > "Always remember that you are absolutely unique. Just like everyone else."  
 > &ndash;Unknown
