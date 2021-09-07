@@ -14,7 +14,7 @@ _Tasty TADS 3 recipes for solving common and uncommon problems._
 ## Actions
 * [[Separated by the same language|VerbSynonyms]]: Make multiple verbs mean the same thing
 
-## Travel
+## Travel &amp; locations
 * [[Leave nothing but footprints|AutoClosingDoor]]: Make an auto-closing door
 
 ## Code
