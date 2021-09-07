@@ -16,6 +16,7 @@ _Tasty TADS 3 recipes for solving common and uncommon problems._
 
 ## Travel &amp; locations
 * [[Leave nothing but footprints|AutoClosingDoor]]: Make an auto-closing door
+* [[Ubiquity|MultiLoc]]: Put an item in multiple locations ([[adv3Lite]] only)
 
 ## Code
 * [[adv3Lite]], an alternative library for the TADS 3 system
