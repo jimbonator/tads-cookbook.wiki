@@ -47,3 +47,7 @@ fnortiner: Thing 'a fnortiner' 'fnortiner' @kitchen
 Here a custom `introduced` property is added to the object.  By setting `useInitSpecialDesc` to its inverse, the `initSpecialDesc` property is only used the first time.  Thereafter, TADS will display the `specialDesc` property when including the item in inventory.
 
 [Source](https://github.com/jimbonator/tads-cookbook/blob/main/src/useInitSpecialDesc/useInitSpecialDesc.t)
+
+## See also
+* [[specialDesc]]
+* [[initSpecialDesc]]
