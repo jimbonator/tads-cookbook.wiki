@@ -48,7 +48,7 @@ You push the button.
 Gray.  Lifeless.  Bereft of life.
 ```
 
-## Solution
+## Solution #1
 `desc` can be written as a function instead of a double-quoted string:
 ```
 pushMe: Button 'a button' 'button' @kitchen
@@ -73,3 +73,12 @@ pushMe: Button 'a button' 'button' @kitchen
 This technique may be used for any describing property, such as [[initSpecialDesc]] or `feelDesc`.  See [["property as function"|PropertyAsFunction]] for more information.
 
 [Source](https://github.com/jimbonator/tads-cookbook/blob/main/src/MutableDesc/MutableDesc.t)
+
+## Solution #2
+Use a [string template](https://www.tads.org/t3doc/doc/sysman/strlit.htm#strtpl), which allows you to embed conditional statements into your string:
+```
+  desc = "<<if isOn>>The button pulses with dancing, vibrant colors.<<else>>Gray.  Lifeless.  Bereft of life.<<end>>"
+```
+Note that this solution doesn't require using a function (`desc =`, not `desc {`).
+
+TADS string templates are quite powerful, and can be used to display random strings, strings in cyclical order, and more.  See the [TADS System Manual](https://www.tads.org/t3doc/doc/sysman/strlit.htm#strtpl) for more information.
