@@ -80,8 +80,7 @@ It's a cooking pot.
 >examine pot
 It's a cooking pot.
 ```
-
+[Source](https://github.com/jimbonator/tads-cookbook/blob/main/src/OneOfStopping/OneOfStopping.t)
 ## See also
-
 * [[PrintedText]]
 * [[useInitSpecialDesc]]
