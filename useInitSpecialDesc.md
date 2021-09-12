@@ -1,5 +1,7 @@
 # The bloom is off the rose: Give an item a unique introduction when it's first seen
 
+_For a potentially easier solution to this problem, see [[OneOfStopping]]._
+
 ## Problem
 You want an item to have a "magical" introduction when it's first seen, and fall back to a less flashy description when it's seen later:
 ```
@@ -45,5 +47,6 @@ Here the standard `seen` property is used to indicate if the item has been seen 
 [Source](https://github.com/jimbonator/tads-cookbook/blob/main/src/useInitSpecialDesc/useInitSpecialDesc.t)
 
 ## See also
+* [[oneOfStopping]]
 * [[specialDesc]]
 * [[initSpecialDesc]]
