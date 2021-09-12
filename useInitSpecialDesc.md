@@ -33,18 +33,14 @@ fnortiner: Thing 'a fnortiner' 'fnortiner' @kitchen
 
   // introduction initSpecialDesc, printed only the first time the item is listed
   // in the room's inventory
-  introduced = nil
-  useInitSpecialDesc = !introduced
-  initSpecialDesc {
-    "Wow!  You found a dual-overhead oscillating fnortiner!  ";
-    introduced = true;
-  }
+  useInitSpecialDesc = !seen
+  initSpecialDesc = "Wow!  On the floor is a dual-overhead oscillating fnortiner!  "
 
   // custom description printed thereafter
   specialDesc = "Meh.  A fnortiner is here.  "
 ;
 ```
-Here a custom `introduced` property is added to the object.  By setting `useInitSpecialDesc` to its inverse, the `initSpecialDesc` property is only used the first time.  Thereafter, TADS will display the `specialDesc` property when including the item in inventory.
+Here the standard `seen` property is used to indicate if the item has been seen by the player yet.  By setting `useInitSpecialDesc` to its inverse, the `initSpecialDesc` property is only used the first time.  Thereafter, TADS will display the `specialDesc` property when including the item in inventory.
 
 [Source](https://github.com/jimbonator/tads-cookbook/blob/main/src/useInitSpecialDesc/useInitSpecialDesc.t)
 
