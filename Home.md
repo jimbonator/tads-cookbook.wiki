@@ -20,6 +20,7 @@ _Tasty TADS 3 recipes for solving common and uncommon problems._
 * [[Leave nothing but footprints|AutoClosingDoor]]: Make an auto-closing door
 * [[Ubiquity|MultiLoc]]: Put an item in multiple locations ([[adv3Lite]] only)
 * [[Never get a second chance|OneOfStopping]]: Make a unique room or item introduction
+* [[Make an entrance|Enterable]]: Allow players to GO IN a building or room
 
 ## Code
 * [[adv3Lite]], an alternate library for TADS 3
