@@ -50,3 +50,5 @@ pantry: Room 'Walk-in Pantry' 'a pantry'
 ;
 ```
 Note that the `in` and `out` properties are still used.  This permits the player to simply type `ENTER` or `IN` to move to the pantry.  The presence of the `Enterable` allows them to also type `GO IN PANTRY`.
+
+[Source](https://github.com/jimbonator/tads-cookbook/blob/main/src/Enterable/Enterable.t)
