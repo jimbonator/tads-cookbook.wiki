@@ -3,6 +3,7 @@
 _Tasty TADS 3 recipes for solving common and uncommon problems._
 
 * [[Contribute a recipe|Contributing]]
+* [adv3Lite periplus](https://jimbonator.github.io/tads-cookbook/adv3Lite/): Organizes the adv3Lite library by topics and subject matter
 
 ## Tangibles
 * [[Stay flexible|MutableDesc]]: Write a description that changes based on the situation
