@@ -3,7 +3,7 @@
 _Tasty TADS 3 recipes for solving common and uncommon problems._
 
 * [[Contribute a recipe|Contributing]]
-* [adv3Lite periplus](https://jimbonator.github.io/tads-cookbook/adv3/): Organizes the standard adv3 library by topics and subject matter
+* [adv3 periplus](https://jimbonator.github.io/tads-cookbook/adv3/): Organizes the standard adv3 library by topics and subject matter
 * [adv3Lite periplus](https://jimbonator.github.io/tads-cookbook/adv3Lite/): Organizes the adv3Lite library by topics and subject matter
 
 ## Tangibles
