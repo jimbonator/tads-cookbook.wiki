@@ -6,6 +6,9 @@ _Tasty TADS 3 recipes for solving common and uncommon problems._
 * [adv3 periplus](https://jimbonator.github.io/tads-cookbook/adv3/): Organizes the standard adv3 library by topics and subject matter
 * [adv3Lite periplus](https://jimbonator.github.io/tads-cookbook/adv3Lite/): Organizes the adv3Lite library by topics and subject matter
 
+## Game
+* [[A helping hand|IntroHints]]: Offer the player introductory hints about the game
+
 ## Tangibles
 * [[Stay flexible|MutableDesc]]: Write a description that changes based on the situation
 * Special descriptions:
