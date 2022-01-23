@@ -24,7 +24,9 @@ The kitchen sink isn't important.
 ```
 It _is_ possible to override `Decoration` to make an object interactive, but it's usually more trouble than it's worth.
 
-The solution here is to make the sink a `Fixture`, which is easier to extend for interactivity.  However, there's _another_ class which seems appropriate: `Immovable` and its subclasses, such as `Heavy`.
+The solution here is to make the sink a `Fixture`, which is easier to extend for interactivity.
+
+However, there's _another_ class which seems appropriate: `Immovable` and its subclasses, such as `Heavy`.
 
 So, should the sink be a `Decoration`, a `Fixture`, or an `Immovable`?
 
