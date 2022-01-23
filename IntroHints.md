@@ -54,4 +54,4 @@ VerbRule(Help)
 
 Author: [Brett Witty](https://github.com/BrettWitty)
 
-[Source](https://github.com/jimbonator/tads-cookbook/blob/main/src/ExplainGame/ExplainGame.t)
+[Source](https://github.com/jimbonator/tads-cookbook/blob/main/src/IntroHints/IntroHints.t)
