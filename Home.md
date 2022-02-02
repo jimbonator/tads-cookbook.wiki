@@ -8,6 +8,7 @@ _Tasty TADS 3 recipes for solving common and uncommon problems._
 
 ## Game
 * [[A helping hand|IntroHints]]: Offer the player introductory hints about the game
+* [[IF is for everyone|ForEveryone]]: Make menus accessible to screen reader users at startup
 
 ## Tangibles
 * [[Stay flexible|MutableDesc]]: Write a description that changes based on the situation
